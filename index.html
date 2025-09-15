@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+  <title>Funções Matemáticas Interativas - IFPE</title>
+</head>
+
+<body>
+  <header>
+    <h1>Funções Matemáticas Interativas - IFPE</h1>
+  </header>
+  <main>
+
+    <div class="funcao">
+      <h2>1. Função Afim f(x) = 2x + 3</h2>
+      <p><strong>Definição Matemática:</strong> Função linear que associa cada x real a 2x + 3. Representação gráfica:
+        reta com inclinação 2 e intercepto 3.</p>
+      <p><strong>Aplicação Real:</strong> Ajuste de UI, escalas de elementos, gráficos lineares e progressões lineares
+        em dashboards.</p>
+      <div class="input-group">
+        <input type="number" id="f1-input" placeholder="x">
+        <button onclick="desenharFuncao(1)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f1-result"></div>
+      <canvas id="f1-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>2. Função Quadrática f(x) = x²</h2>
+      <p><strong>Definição Matemática:</strong> Função que associa x ao seu quadrado. Gráfico: parábola com vértice na
+        origem e concavidade para cima.</p>
+      <p><strong>Aplicação Real:</strong> Trajetórias de projéteis, animações de saltos em jogos, movimentos parabólicos
+        de elementos na web.</p>
+      <div class="input-group">
+        <input type="number" id="f2-input" placeholder="x">
+        <button onclick="desenharFuncao(2)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f2-result"></div>
+      <canvas id="f2-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>3. Função Modular f(x) = |x|</h2>
+      <p><strong>Definição Matemática:</strong> Associa a cada x real o seu valor absoluto, sempre não-negativo.</p>
+      <p><strong>Aplicação Real:</strong> Distância entre pontos, colisões em jogos, posição de elementos sem considerar
+        direção.</p>
+      <div class="input-group">
+        <input type="number" id="f3-input" placeholder="x">
+        <button onclick="desenharFuncao(3)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f3-result"></div>
+      <canvas id="f3-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>4. Função Exponencial f(x) = 2^x</h2>
+      <p><strong>Definição Matemática:</strong> Associa a cada x real 2 elevado a x. Cresce rapidamente para valores
+        positivos.</p>
+      <p><strong>Aplicação Real:</strong> Crescimento populacional, finanças (juros compostos), aumento rápido de
+        valores, animações de aceleração.</p>
+      <div class="input-group">
+        <input type="number" id="f4-input" placeholder="x">
+        <button onclick="desenharFuncao(4)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f4-result"></div>
+      <canvas id="f4-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>5. Função Logarítmica f(x) = log(x)</h2>
+      <p><strong>Definição Matemática:</strong> Inversa da função exponencial. Cresce lentamente para valores grandes de
+        x.</p>
+      <p><strong>Aplicação Real:</strong> Escalas logarítmicas em gráficos, dB em áudio, compressão de dados e medição
+        de intensidade de luz.</p>
+      <div class="input-group">
+        <input type="number" id="f5-input" placeholder="x">
+        <button onclick="desenharFuncao(5)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f5-result"></div>
+      <canvas id="f5-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>6. Função Seno f(x) = sin(x)</h2>
+      <p><strong>Definição Matemática:</strong> Função trigonométrica periódica, oscila entre -1 e 1.</p>
+      <p><strong>Aplicação Real:</strong> Movimento oscilatório em física, animações de rotação, ondas sonoras, rotação
+        de elementos na web.</p>
+      <div class="input-group">
+        <input type="number" id="f6-input" placeholder="x (rad)">
+        <button onclick="desenharFuncao(6)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f6-result"></div>
+      <canvas id="f6-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>7. Função Cosseno f(x) = cos(x)</h2>
+      <p><strong>Definição Matemática:</strong> Função trigonométrica periódica, oscila entre -1 e 1, f(0)=1.</p>
+      <p><strong>Aplicação Real:</strong> Rotação de elementos, gráficos circulares, cálculo de ângulos em
+        geolocalização e física.</p>
+      <div class="input-group">
+        <input type="number" id="f7-input" placeholder="x (rad)">
+        <button onclick="desenharFuncao(7)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f7-result"></div>
+      <canvas id="f7-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>8. Função Tangente f(x) = tan(x)</h2>
+      <p><strong>Definição Matemática:</strong> Função trigonométrica periódica com assíntotas verticais, representa
+        razão seno/cosseno.</p>
+      <p><strong>Aplicação Real:</strong> Cálculo de ângulos inclinados, simulação de perspectivas, rotações em jogos e
+        gráficos interativos.</p>
+      <div class="input-group">
+        <input type="number" id="f8-input" placeholder="x (rad)">
+        <button onclick="desenharFuncao(8)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f8-result"></div>
+      <canvas id="f8-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>9. Função Raiz f(x) = √x</h2>
+      <p><strong>Definição Matemática:</strong> Associa x ≥ 0 à raiz quadrada de x.</p>
+      <p><strong>Aplicação Real:</strong> Cálculo de distância entre pontos, gráficos de dispersão, efeitos visuais
+        suavizados na web.</p>
+      <div class="input-group">
+        <input type="number" id="f9-input" placeholder="x">
+        <button onclick="desenharFuncao(9)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f9-result"></div>
+      <canvas id="f9-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>10. Função Constante f(x) = 5</h2>
+      <p><strong>Definição Matemática:</strong> Para qualquer x real, f(x)=5.</p>
+      <p><strong>Aplicação Real:</strong> Mantém valores fixos, como margens, cores de elementos ou limites em
+        interfaces web.</p>
+      <div class="input-group">
+        <input type="number" id="f10-input" placeholder="x">
+        <button onclick="desenharFuncao(10)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f10-result"></div>
+      <canvas id="f10-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>11. Função Crescente f(x) = x</h2>
+      <p><strong>Definição Matemática:</strong> Função linear crescente, valor aumenta à medida que x aumenta.</p>
+      <p><strong>Aplicação Real:</strong> Barras de progresso, escalas de zoom, mapeamento de dados em gráficos
+        lineares.</p>
+      <div class="input-group">
+        <input type="number" id="f11-input" placeholder="x">
+        <button onclick="desenharFuncao(11)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f11-result"></div>
+      <canvas id="f11-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>12. Função Decrescente f(x) = -x</h2>
+      <p><strong>Definição Matemática:</strong> Função linear decrescente, valor diminui à medida que x aumenta.</p>
+      <p><strong>Aplicação Real:</strong> Efeitos de fade out, regressão de valores, barras invertidas em dashboards.
+      </p>
+      <div class="input-group">
+        <input type="number" id="f12-input" placeholder="x">
+        <button onclick="desenharFuncao(12)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f12-result"></div>
+      <canvas id="f12-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>13. Função Par f(x) = x²</h2>
+      <p><strong>Definição Matemática:</strong> f(-x) = f(x). Representa simetria em relação ao eixo y.</p>
+      <p><strong>Aplicação Real:</strong> Simetria de elementos em interfaces, gráficos centrados, colisões simétricas
+        em jogos.</p>
+      <div class="input-group">
+        <input type="number" id="f13-input" placeholder="x">
+        <button onclick="desenharFuncao(13)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f13-result"></div>
+      <canvas id="f13-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>14. Função Ímpar f(x) = x³</h2>
+      <p><strong>Definição Matemática:</strong> f(-x) = -f(x). Possui simetria em relação à origem.</p>
+      <p><strong>Aplicação Real:</strong> Alternância de direção em gráficos, movimentos invertidos, animações de
+        rotação e escalas em jogos.</p>
+      <div class="input-group">
+        <input type="number" id="f14-input" placeholder="x">
+        <button onclick="desenharFuncao(14)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f14-result"></div>
+      <canvas id="f14-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>15. Função Composta f(x) = (2x+1)²</h2>
+      <p><strong>Definição Matemática:</strong> Combinação de duas funções: g(x)=2x+1 e f(x)=x². f(g(x)) = (2x+1)².</p>
+      <p><strong>Aplicação Real:</strong> Processamento em etapas, pipelines de dados, efeitos visuais complexos em web
+        e jogos.</p>
+      <div class="input-group">
+        <input type="number" id="f15-input" placeholder="x">
+        <button onclick="desenharFuncao(15)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f15-result"></div>
+      <canvas id="f15-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>16. Função Sobrejetiva f(x) = x² (domínio completo)</h2>
+      <p><strong>Definição Matemática:</strong> Imagem da função cobre todo o contradomínio, cada valor do contradomínio
+        é atingido.</p>
+      <p><strong>Aplicação Real:</strong> Garante cobertura completa em gráficos, mapeamento de dados e dashboards
+        interativos.</p>
+      <div class="input-group">
+        <input type="number" id="f16-input" placeholder="x">
+        <button onclick="desenharFuncao(16)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f16-result"></div>
+      <canvas id="f16-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>17. Função Injetiva f(x) = 2x + 1</h2>
+      <p><strong>Definição Matemática:</strong> Cada x gera um valor único f(x), nenhum valor se repete.</p>
+      <p><strong>Aplicação Real:</strong> IDs únicos, posições de elementos, mapeamento exclusivo em web e bancos de
+        dados.</p>
+      <div class="input-group">
+        <input type="number" id="f17-input" placeholder="x">
+        <button onclick="desenharFuncao(17)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f17-result"></div>
+      <canvas id="f17-canvas" width="300" height="300"></canvas>
+    </div>
+
+    <div class="funcao">
+      <h2>18. Função Bijetora f(x) = x + 1</h2>
+      <p><strong>Definição Matemática:</strong> Função injetora e sobrejetora; cada x corresponde a um y único e todos
+        os y são atingidos.</p>
+      <p><strong>Aplicação Real:</strong> Conversão de escalas completa, mapeamento único de elementos, sistemas de
+        coordenadas ou IDs completos.</p>
+      <div class="input-group">
+        <input type="number" id="f18-input" placeholder="x">
+        <button onclick="desenharFuncao(18)">Calcular & Desenhar</button>
+      </div>
+      <div class="resultado" id="f18-result"></div>
+      <canvas id="f18-canvas" width="300" height="300"></canvas>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
